@@ -2,7 +2,9 @@
   "accueil": "Bienvenue chez 1G-Link",
   "videos": [
     "assets/videos/lunch-learn-octobre-rose.mp4",
-    "https://1glink.com/assets/imgs/video/adn-1glink.webm"
+    "https://1glink.com/assets/imgs/video/adn-1glink.webm",
+    "assets/videos/tv.mp4",
+    "assets/videos/v2-9.mp4"
   ],
   "dureeAccueilSecondes": 15,
   "messagesInternes": [
